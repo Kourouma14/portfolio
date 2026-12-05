@@ -4,121 +4,129 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accueil - Portfolio Kourouma Abdoulaye</title>
+    <meta name="description" content="Abdoulaye Kourouma — Ingénieur logiciel, développeur Full-Stack (Laravel, Flutter) et mobile à Conakry. Applications web et mobiles publiées sur Google Play et App Store.">
+    <meta name="theme-color" content="#070d0c">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="assets/css/modern.css">
+    <link rel="stylesheet" href="assets/css/home-scroll.css">
+    <link rel="stylesheet" href="assets/css/intro.css">
+    <script>try{if(!sessionStorage.getItem("hxIntro"))document.documentElement.classList.add("hx-lock")}catch(e){document.documentElement.classList.add("hx-lock")}</script>
 </head>
-<body data-page="home">
-    <!-- L'élément qui recevra la barre de navigation -->
+<body data-page="home" class="hx hx-pre">
+    <!-- Intro pipeline Build → Test → Production -->
+    <div id="hx-intro" role="status" aria-label="Démarrage du portfolio">
+      <div class="in-box">
+        <div class="in-top"><span><b>kourouma</b>@portfolio ~ pipeline CI/CD</span><span class="in-state">INITIALISATION</span></div>
+        <div class="in-pipe">
+          <div class="in-st"><div class="in-ic"><svg viewBox="0 0 24 24"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><b>BUILD</b><small>compilation</small></div><div class="in-ln"><i></i></div>
+          <div class="in-st"><div class="in-ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><b>TEST</b><small>qualité</small></div><div class="in-ln"><i></i></div>
+          <div class="in-st"><div class="in-ic"><svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2M12 15 9 12c.6-3.6 3.5-7.4 9-8.6 0 5.500-3.4 8.400-6 9.600ZM9 12H5l2-3.500h3.500M12 15v4l3.500-2 .5-3.500"/><circle cx="15" cy="9" r="1.200"/></svg></div><b>PRODUCTION</b><small>déploiement</small></div>
+        </div>
+        <div class="in-bar"><i></i></div><div class="in-pct">0%</div>
+        <div class="in-log"></div>
+      </div>
+      <button class="in-skip" type="button">Passer ›</button>
+    </div>
+
     <div id="navbar-placeholder"></div>
 
-    <!-- Section Hero -->
-    <section class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <p class="hero-label">Ingénieur Logiciel &amp; Développeur Full-Stack</p>
-                <h1>Je suis <span class="highlight">Abdoulaye Kourouma</span>,<br>
-                Développeur Full-Stack &amp; Mobile</h1>
-                <p>Ingénieur logiciel et développeur Full-Stack avec plus de 4 ans d'expérience dans le développement, le déploiement et la maintenance d'applications web et mobiles. Je publie également les applications sur Google Play et l'App Store.</p>
-                <div class="hero-actions">
-                    <a href="projets.html" class="hero-btn">Voir mes projets</a>
-                    <a href="contact.html" class="hero-btn secondary">Me contacter</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="developer-stage" aria-label="Illustration animée d'un ordinateur de développeur">
-                    <span class="floating-tech tech-html">&lt;/&gt;</span>
-                    <span class="floating-tech tech-flutter">F</span>
-                    <span class="floating-tech tech-laravel">L</span>
-                    <span class="code-particle particle-one"></span>
-                    <span class="code-particle particle-two"></span>
-                    <span class="code-particle particle-three"></span>
+    <!-- Scène animée au défilement -->
+    <div class="hx-scroller">
+      <div class="hx-stage">
+        <svg class="hx-rib" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hx-g" x1="0" x2="1"><stop offset="0" stop-color="#1dd1a1"/><stop offset=".6" stop-color="#3498db"/><stop offset="1" stop-color="#fcd116"/></linearGradient></defs><path id="hx-rp" d="M-60 820 C 220 330, 430 1120, 690 520 S 980 170, 1080 330" fill="none" stroke="url(#hx-g)" stroke-width="10" stroke-linecap="round" opacity=".8"/></svg>
+        <div class="hx-word">KOUROUMA</div>
+        <div class="hx-word em">BACK-END</div>
+        <div class="hx-word bl">MOBILE</div>
+        <div class="hx-word em">PROJETS</div>
 
-                    <div class="developer-laptop">
-                        <div class="laptop-screen">
-                            <div class="screen-toolbar">
-                                <span class="window-dot dot-red"></span>
-                                <span class="window-dot dot-yellow"></span>
-                                <span class="window-dot dot-green"></span>
-                                <span class="screen-file">developer.php</span>
-                            </div>
-                            <div class="code-editor">
-                                <div class="code-line"><span class="line-number">1</span><span class="code-purple">&lt;?php</span></div>
-                                <div class="code-line"><span class="line-number">2</span><span class="code-white">class</span> <span class="code-blue">Developer</span></div>
-                                <div class="code-line"><span class="line-number">3</span><span>{</span></div>
-                                <div class="code-line"><span class="line-number">4</span>&nbsp;&nbsp;<span class="code-purple">public</span> <span class="code-green">build</span><span>()</span></div>
-                                <div class="code-line"><span class="line-number">5</span>&nbsp;&nbsp;<span>{</span></div>
-                                <div class="code-line code-active"><span class="line-number">6</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-white">return</span> <span class="code-orange">'Innovation'</span><span class="typing-cursor"></span></div>
-                                <div class="code-line"><span class="line-number">7</span>&nbsp;&nbsp;<span>}</span></div>
-                                <div class="code-line"><span class="line-number">8</span><span>}</span></div>
-                            </div>
-                        </div>
-                        <div class="laptop-base">
-                            <div class="keyboard">
-                                <span></span><span></span><span></span><span></span><span></span>
-                                <span></span><span></span><span></span><span></span><span></span>
-                                <span></span><span></span><span></span><span></span><span></span>
-                            </div>
-                            <div class="trackpad"></div>
-                        </div>
-                    </div>
-                    <div class="laptop-shadow"></div>
-                </div>
+        <figure class="hx-dev" aria-label="Aperçu de mon travail">
+          <div class="hx-win">
+            <div class="hx-bar"><i></i><i></i><i></i><span id="hx-file">developer.php</span></div>
+            <div class="hx-body">
+              <div class="hx-ly hx-code">
+                <div><b>1</b><span class="k">&lt;?php</span></div>
+                <div><b>2</b><span class="k">class</span> <span class="n">Developer</span></div>
+                <div><b>3</b>{</div>
+                <div><b>4</b>&nbsp;&nbsp;<span class="k">public function</span> <span class="f2">build</span>()</div>
+                <div><b>5</b>&nbsp;&nbsp;{</div>
+                <div><b>6</b>&nbsp;&nbsp;&nbsp;&nbsp;<span class="k">return</span> <span class="s">'Innovation'</span>;<span class="cur"></span></div>
+                <div><b>7</b>&nbsp;&nbsp;}</div>
+                <div><b>8</b>}</div>
+              </div>
+              <div class="hx-ly hx-code">
+                <div><b>$</b><span class="f2">curl</span> -X GET /api/v1/orders</div>
+                <div><b>›</b><span class="k">HTTP/1.1</span> <span class="f2">200 OK</span></div>
+                <div><b>›</b>{</div>
+                <div><b>›</b>&nbsp;&nbsp;<span class="n">"status"</span>: <span class="s">"success"</span>,</div>
+                <div><b>›</b>&nbsp;&nbsp;<span class="n">"auth"</span>: <span class="s">"Sanctum · JWT"</span>,</div>
+                <div><b>›</b>&nbsp;&nbsp;<span class="n">"data"</span>: [ ... ]</div>
+                <div><b>›</b>}</div>
+              </div>
+              <div class="hx-ly hx-shot ct"><img src="assets/images/vaandi.png" alt="Application vaandi, super-app e-commerce"></div>
+              <div class="hx-ly hx-col">
+                <img src="assets/images/icaisse.png" alt="iCAISSE PRO"><img src="assets/images/ecolepro.png" alt="ECOLEPRO224"><img src="assets/images/origo-africa.png" alt="Origo Africa">
+              </div>
             </div>
+          </div>
+        </figure>
+
+        <div class="hx-cap" aria-live="polite">
+          <span>Abdoulaye Kourouma — Ingénieur logiciel &amp; développeur Full-Stack, Conakry</span>
+          <span>Laravel : API RESTful robustes, sécurisées et prêtes pour la production</span>
+          <span>Flutter : apps Android &amp; iOS publiées sur Google Play et l’App Store</span>
+          <span>9+ projets livrés — du SaaS à la super-app</span>
         </div>
+        <div class="hx-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="hx-hint">Défiler</div>
+      </div>
+    </div>
+
+    <!-- Qui suis-je -->
+    <section class="hx-sec">
+      <div class="hx-about">
+        <div class="hx-ph hx-rv"><img src="assets/images/profile-opt.webp" alt="Portrait d’Abdoulaye Kourouma" width="520" height="520"></div>
+        <div class="hx-rv">
+          <div class="hx-lbl">// Qui suis-je ?</div>
+          <h2>Je transforme des besoins en <em>produits qui tournent</em>.</h2>
+          <p>Ingénieur logiciel et développeur Full-Stack avec plus de 4 ans d’expérience dans le développement, le déploiement et la maintenance d’applications web et mobiles. Je publie aussi les applications sur Google Play et l’App Store.</p>
+          <div class="hx-tags"><span>Laravel</span><span>Flutter</span><span>React</span><span>PHP</span><span>Réseaux &amp; Systèmes</span></div>
+        </div>
+      </div>
+      <div class="hx-g">
+        <div class="hx-card hx-rv"><h3>🚀 Back-End &amp; API</h3><p>Spécialiste Laravel (PHP) pour la création d’API RESTful et d’architectures logicielles robustes et sécurisées.</p></div>
+        <div class="hx-card hx-rv" style="transition-delay:.08s"><h3>📱 Mobile &amp; Web</h3><p>Flutter pour des applications Android et iOS fluides, préparation des versions et publication sur Google Play et l’App Store.</p></div>
+        <div class="hx-card hx-rv" style="transition-delay:.16s"><h3>🌐 Réseaux &amp; Systèmes</h3><p>Administration réseau, support N1/N2, Windows Server, VLAN, DHCP et DNS.</p></div>
+        <div class="hx-card hx-rv" style="transition-delay:.24s"><h3>💡 Architecte de solutions</h3><p>Vision globale : de la modélisation de la base de données à l’expérience utilisateur sur l’application finale.</p></div>
+      </div>
+      <div class="hx-st">
+        <div class="hx-rv"><b class="hx-num" data-n="4">0+</b><span>ans d’expérience</span></div>
+        <div class="hx-rv"><b class="hx-num" data-n="9">0+</b><span>projets réalisés</span></div>
+        <div class="hx-rv"><b class="hx-num" data-n="5">0+</b><span>technologies maîtrisées</span></div>
+      </div>
     </section>
 
-    <!-- Section Présentation rapide -->
-    <section class="quick-intro">
-        <div class="container">
-            <h2>Qui suis-je ?</h2>
-            <div class="intro-cards">
-                <div class="intro-card">
-                    <h3>🚀 Back-End & API</h3>
-                    <p>Spécialiste Laravel (PHP) pour la création d'API RESTful et d'architectures logicielles robustes et sécurisées.</p>
-                </div>
-                <div class="intro-card">
-                    <h3>📱 Mobile & Web</h3>
-                    <p>Développement cross-platform avec Flutter pour des applications Android et iOS fluides, préparation des versions et publication sur Google Play et l'App Store.</p>
-                </div>
-                <div class="intro-card">
-                    <h3>🌐 Réseaux & Systèmes</h3>
-                    <p>Compétences en administration réseau, support N1/N2, configuration Windows Server, VLAN, DHCP et DNS.</p>
-                </div>
-                <div class="intro-card">
-                    <h3>💡 Architecte de Solutions</h3>
-                    <p>Vision globale des projets, de la modélisation de la base de données à l'expérience utilisateur sur l'application finale.</p>
-                </div>
-            </div>
-
-            <!-- Stats rapides -->
-            <div class="stats-row">
-                <div class="stat-item">
-                    <span class="stat-number">4+</span>
-                    <span class="stat-label">Ans d'expérience</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">9+</span>
-                    <span class="stat-label">Projets réalisés</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">5+</span>
-                    <span class="stat-label">Technologies maîtrisées</span>
-                </div>
-            </div>
-
-            <div class="cta-section">
-                <h3>Découvrez mon univers</h3>
-                <div class="cta-buttons">
-                    <a href="apropos.html" class="cta-btn">En savoir plus</a>
-                    <a href="contact.html" class="cta-btn secondary">Me contacter</a>
-                </div>
-            </div>
-        </div>
+    <!-- Projets phares -->
+    <section class="hx-sec">
+      <div class="hx-lbl hx-rv">// Réalisations</div>
+      <h2 class="hx-rv">Projets <em>phares</em></h2>
+      <div class="hx-pj"><a class="hx-p hx-rv" href="https://admin.nemeya.app" target="_blank" rel="noopener" style="transition-delay:0ms"><div class="im"><img src="assets/images/nemeya.png" alt="Aperçu Nemeya App" loading="lazy"></div><div class="tx"><small>01 · LARAVEL · FLUTTER · ADMIN</small><h3>Nemeya App</h3><p>Dashboard d'administration Laravel avec gestion des utilisateurs, contenus et statistiques en temps réel.</p></div></a><a class="hx-p hx-rv" href="https://trool.app" target="_blank" rel="noopener" style="transition-delay:90ms"><div class="im"><img src="assets/images/trool.png" alt="Aperçu Trool - Gestion de Communautés" loading="lazy"></div><div class="tx"><small>02 · FLUTTER · MOBILE · SOCIAL</small><h3>Trool - Gestion de Communautés</h3><p>Application Flutter cross-platform avec fonctionnalités sociales, messagerie et gestion de membres.</p></div></a><a class="hx-p hx-rv" href="https://dvelgegroup.com" target="_blank" rel="noopener" style="transition-delay:180ms"><div class="im"><img src="assets/images/dvelgegroup.png" alt="Aperçu Dvelge Group - Site Corporate" loading="lazy"></div><div class="tx"><small>03 · PHP · CORPORATE · BUSINESS</small><h3>Dvelge Group - Site Corporate</h3><p>Site vitrine corporate moderne en PHP, design sobre et responsive, optimisé pour le référencement.</p></div></a><a class="hx-p hx-rv" href="https://formation.dvelgegroup.com" target="_blank" rel="noopener" style="transition-delay:0ms"><div class="im"><img src="assets/images/dvelgegroup.png" alt="Aperçu Dvelge Formation - E-learning" loading="lazy"></div><div class="tx"><small>04 · PHP · EDUCATION · LMS</small><h3>Dvelge Formation - E-learning</h3><p>Plateforme LMS en PHP avec gestion des apprenants, des cours, des inscriptions et des certifications.</p></div></a><a class="hx-p hx-rv" href="http://admin.vaandi.app/" target="_blank" rel="noopener" style="transition-delay:90ms"><div class="im"><img src="assets/images/vaandi.png" alt="Aperçu vaandi - Super-App E-commerce" loading="lazy"></div><div class="tx"><small>05 · FLUTTER · LARAVEL · REACT</small><h3>vaandi - Super-App E-commerce</h3><p>Écosystème complet avec apps mobiles Flutter, back-end Laravel et interfaces React pour admins, partenaires et utilisateurs.</p></div></a><a class="hx-p hx-rv" href="projets.html" style="transition-delay:180ms"><div class="im"><img src="assets/images/icaisse.png" alt="Aperçu iCAISSE PRO - Gestion Restaurant" loading="lazy"></div><div class="tx"><small>06 · PHP · BOOTSTRAP · AJAX · SAAS</small><h3>iCAISSE PRO - Gestion Restaurant</h3><p>Application web SaaS en PHP et Ajax pour la gestion des commandes, stocks et facturation en temps réel.</p></div></a></div>
+      <div style="text-align:center;margin-top:5vh"><a class="hx-bt o" href="projets.html">Voir les 9 projets →</a></div>
     </section>
 
-    <!-- L'élément qui recevra le pied de page -->
+    <div class="hx-mq" aria-hidden="true"><div><span>Laravel</span><span>Flutter</span><span>PHP</span><span>React</span><span>MySQL</span><span>API REST</span><span>Dart</span><span>Bootstrap</span><span>Ajax</span><span>WordPress</span><span>Windows Server</span><span>VLAN</span><span>DHCP</span><span>DNS</span><span>Laravel</span><span>Flutter</span><span>PHP</span><span>React</span><span>MySQL</span><span>API REST</span><span>Dart</span><span>Bootstrap</span><span>Ajax</span><span>WordPress</span><span>Windows Server</span><span>VLAN</span><span>DHCP</span><span>DNS</span></div></div>
+
+    <!-- Contact -->
+    <section class="hx-cta">
+      <div class="hx-av hx-rv">Disponible — Freelance &amp; CDI · Conakry ou remote</div>
+      <h2 class="hx-rv">Un projet en tête ?<br><em style="font-style:normal;background:linear-gradient(90deg,#1dd1a1,#3498db);-webkit-background-clip:text;background-clip:text;color:transparent">Construisons-le.</em></h2>
+      <p class="hx-rv">Application mobile, API, système de gestion ou site vitrine : parlons de votre besoin.</p>
+      <div class="hx-rv"><a class="hx-bt" href="contact.html">Me contacter</a><a class="hx-bt o" href="assets/cv/CV%20ABDOULAYE%20KOUROUMA.pdf" target="_blank" rel="noopener">Télécharger mon CV</a></div>
+    </section>
+
     <div id="footer-placeholder"></div>
 
     <script src="script.js"></script>
+    <script src="assets/js/home-scroll.js"></script>
+    <script src="assets/js/intro.js"></script>
 </body>
 </html>
