@@ -1,0 +1,40 @@
+/* Intro « pipeline CI/CD » : Build → Test → Production */
+html:not(.hx-lock) #hx-intro{display:none}
+html.hx-lock,html.hx-lock body{overflow:hidden}
+#hx-intro{position:fixed;inset:0;z-index:5000;display:flex;align-items:center;justify-content:center;color:#eef6f3;
+ background:radial-gradient(700px circle at 50% 40%,rgba(29,209,161,.14),transparent 65%),linear-gradient(rgba(238,246,243,.04) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(238,246,243,.04) 1px,transparent 1px) 0 0/48px 48px,#050a09;
+ transition:transform 1s cubic-bezier(.76,0,.24,1)}
+#hx-intro.out{transform:translateY(-100%)}
+.in-box{width:min(720px,92vw);background:rgba(10,20,18,.88);border:1px solid rgba(238,246,243,.14);border-radius:18px;padding:26px clamp(16px,4vw,34px) 24px;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 80px rgba(29,209,161,.1);backdrop-filter:blur(8px)}
+.in-top{display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 12px ui-monospace,Consolas,monospace;color:#8fa8a0;margin-bottom:26px}
+.in-top b{color:#1dd1a1;font-weight:700}
+.in-state{padding:5px 12px;border:1px solid rgba(238,246,243,.14);border-radius:99px;color:#eef6f3;white-space:nowrap}
+.in-state:before{content:"● ";color:#fcd116;animation:inb 1s steps(2) infinite}.in-state.done:before{color:#1dd1a1;animation:none}
+@keyframes inb{50%{opacity:.2}}
+.in-pipe{display:flex;align-items:flex-start;justify-content:space-between}
+.in-st{display:flex;flex-direction:column;align-items:center;gap:8px;width:92px;text-align:center}
+.in-ic{position:relative;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;border:2px solid rgba(238,246,243,.2);color:#8fa8a0;transition:.5s;background:#0b1513}
+.in-ic svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.in-st b{font:800 13px 'Segoe UI',system-ui,sans-serif;letter-spacing:.14em;color:#8fa8a0;transition:.4s}
+.in-st small{font:11px ui-monospace,Consolas,monospace;color:#5d756d}
+.in-st.run .in-ic{border-color:#3498db;color:#3498db;box-shadow:0 0 28px rgba(52,152,219,.4)}
+.in-st.run .in-ic:after{content:"";position:absolute;inset:-9px;border-radius:50%;border:2px dashed rgba(52,152,219,.55);animation:inr 2.4s linear infinite}
+@keyframes inr{to{transform:rotate(360deg)}}
+.in-st.run b{color:#eef6f3}
+.in-st.ok .in-ic{background:#1dd1a1;border-color:#1dd1a1;color:#04120e;box-shadow:0 0 34px rgba(29,209,161,.5);animation:inp .6s}
+.in-st.ok b{color:#1dd1a1}
+@keyframes inp{40%{transform:scale(1.18)}}
+.in-ln{flex:1;height:2px;margin:31px 6px 0;background:rgba(238,246,243,.14);position:relative;overflow:hidden;border-radius:2px}
+.in-ln i{position:absolute;inset:0;width:0;background:linear-gradient(90deg,#1dd1a1,#3498db);transition:width .9s}.in-ln.fill i{width:100%}
+.in-bar{height:6px;background:rgba(238,246,243,.1);border-radius:6px;margin:26px 0 8px;overflow:hidden}
+.in-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#1dd1a1,#3498db,#fcd116);transition:width .35s}
+.in-pct{text-align:right;font:700 12px ui-monospace,Consolas,monospace;color:#8fa8a0}
+.in-log{height:168px;margin-top:10px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;font:500 clamp(11px,1.8vw,13.5px)/1.75 ui-monospace,Consolas,monospace;mask:linear-gradient(transparent,#000 30%)}
+.in-log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:inl .3s}
+@keyframes inl{from{opacity:0;transform:translateY(8px)}}
+.in-log .c{color:#cfe3dc}.in-log .c:before{content:"$ ";color:#1dd1a1}.in-log .o{color:#1dd1a1}.in-log .l{color:#fcd116;font-weight:700}
+.in-skip{position:absolute;right:max(20px,3vw);bottom:max(20px,3vh);background:none;border:1px solid rgba(238,246,243,.2);color:#8fa8a0;padding:9px 18px;border-radius:99px;font:600 13px system-ui;cursor:pointer;transition:.3s}
+.in-skip:hover{color:#eef6f3;border-color:#1dd1a1}
+body.hx-pre .hx-code div{animation-play-state:paused}
+@media(max-width:520px){.in-st{width:68px}.in-ic{width:52px;height:52px}.in-ln{margin-top:25px}.in-st small{display:none}}
+@media(prefers-reduced-motion:reduce){#hx-intro{display:none!important}html.hx-lock,html.hx-lock body{overflow:auto}}

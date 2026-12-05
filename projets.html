@@ -5,16 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projets - Portfolio Kourouma Abdoulaye</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="assets/css/projets.css">
-    <link rel="stylesheet" href="assets/css/modern.css">
+    <link rel="stylesheet" href="assets/css/hx-pages.css">
+    <meta name="theme-color" content="#070d0c">
 </head>
-<body data-page="projets">
+<body data-page="projets" class="hx-in">
     <!-- L'élément qui recevra la barre de navigation -->
     <div id="navbar-placeholder"></div>
 
     <!-- En-tête de page -->
     <header class="page-header">
         <div class="container">
+            <div class="hxp-lbl">// 02 · Réalisations</div>
             <h1>Mes Projets</h1>
             <p>Découvrez mes réalisations et expérimentations en développement web et mobile</p>
         </div>
@@ -42,6 +43,87 @@
                     <!-- Projet Veedni -->
                     <div class="project-card" data-category="flutter-laravel full-stack">
                         <div class="project-image">
+                            <img src="assets/images/nemeya.png" alt="Nemeya App">
+                        </div>
+                        <div class="project-content">
+                            <h3>Nemeya App</h3>
+                            <p><strong>Défi :</strong> Concevoir une interface d'administration robuste pour piloter une plateforme mobile complète.</p>
+                            <p><strong>Solution :</strong> Dashboard d'administration Laravel avec gestion des utilisateurs, contenus et statistiques en temps réel.</p>
+                            <div class="project-tags">
+                                <span class="tag">#Laravel</span>
+                                <span class="tag">#Flutter</span>
+                                <span class="tag">#Admin</span>
+                                <span class="tag">#Full-Stack</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="project-btn view-site-btn" data-url="https://admin.nemeya.app">Voir le site</button>
+                                <button class="project-btn secondary view-code-btn" data-project="Nemeya App" disabled>Code (Privé)</button>
+                            </div>
+                        </div>
+                    </div>
+
+            <div class="project-card" data-category="flutter-laravel">
+                        <div class="project-image">
+                            <img src="assets/images/trool.png" alt="trool App">
+                        </div>
+                        <div class="project-content">
+                            <h3>Trool - Gestion de Communautés</h3>
+                            <p><strong>Défi :</strong> Créer une application mobile sociale permettant la création et la gestion de groupes et communautés.</p>
+                            <p><strong>Solution :</strong> Application Flutter cross-platform avec fonctionnalités sociales, messagerie et gestion de membres.</p>
+                            <div class="project-tags">
+                                <span class="tag">#Flutter</span>
+                                <span class="tag">#Mobile</span>
+                                <span class="tag">#Social</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="project-btn view-site-btn" data-url="https://trool.app">Voir le site</button>
+                                <button class="project-btn secondary view-code-btn" data-project="Trool" disabled>Code (Privé)</button>
+                            </div>
+                        </div>
+                    </div>
+
+            <div class="project-card" data-category="php full-stack">
+                        <div class="project-image">
+                            <img src="assets/images/dvelgegroup.png" alt="Dvelge Group">
+                        </div>
+                        <div class="project-content">
+                            <h3>Dvelge Group - Site Corporate</h3>
+                            <p><strong>Défi :</strong> Donner une image professionnelle en ligne au groupe Dvelge et présenter ses différentes activités.</p>
+                            <p><strong>Solution :</strong> Site vitrine corporate moderne en PHP, design sobre et responsive, optimisé pour le référencement.</p>
+                            <div class="project-tags">
+                                <span class="tag">#PHP</span>
+                                <span class="tag">#Corporate</span>
+                                <span class="tag">#Business</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="project-btn view-site-btn" data-url="https://dvelgegroup.com">Voir le site</button>
+                                <button class="project-btn secondary view-code-btn" data-project="Dvelge Group" disabled>Code (Privé)</button>
+                            </div>
+                        </div>
+                    </div>
+
+            <div class="project-card" data-category="php full-stack">
+                        <div class="project-image">
+                            <img src="assets/images/dvelgegroup.png" alt="Dvelge Formation">
+                        </div>
+                        <div class="project-content">
+                            <h3>Dvelge Formation - E-learning</h3>
+                            <p><strong>Défi :</strong> Mettre en place une plateforme de gestion des formations et d'apprentissage en ligne pour le groupe Dvelge.</p>
+                            <p><strong>Solution :</strong> Plateforme LMS en PHP avec gestion des apprenants, des cours, des inscriptions et des certifications.</p>
+                            <div class="project-tags">
+                                <span class="tag">#PHP</span>
+                                <span class="tag">#Education</span>
+                                <span class="tag">#LMS</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="project-btn view-site-btn" data-url="https://formation.dvelgegroup.com">Voir le site</button>
+                                <button class="project-btn secondary view-code-btn" data-project="Dvelge Formation" disabled>Code (Privé)</button>
+                            </div>
+                        </div>
+                    </div>
+
+            <div class="project-card" data-category="flutter-laravel full-stack">
+                        <div class="project-image">
                             <img src="assets/images/vaandi.png" alt="Mockup de l'application Veedni">
                         </div>
                         <div class="project-content">
@@ -61,8 +143,7 @@
                         </div>
                     </div>
 
-                    <!-- Projet iCAISSE PRO -->
-                    <div class="project-card" data-category="php full-stack">
+            <div class="project-card" data-category="php full-stack">
                         <div class="project-image">
                             <img src="assets/images/icaisse.png" alt="Mockup de l'application iCAISSE PRO">
                         </div>
@@ -83,8 +164,7 @@
                         </div>
                     </div>
 
-                    <!-- Projet ECOLEPRO224 -->
-                    <div class="project-card" data-category="php full-stack">
+            <div class="project-card" data-category="php full-stack">
                         <div class="project-image">
                             <img src="assets/images/ecolepro.png" alt="Mockup de l'application ECOLEPRO224">
                         </div>
@@ -105,8 +185,7 @@
                         </div>
                     </div>
 
-                    <!-- Projet Origo Africa -->
-                    <div class="project-card" data-category="php">
+            <div class="project-card" data-category="php">
                         <div class="project-image">
                             <img src="assets/images/origo-africa.png" alt="Mockup du site Origo Africa">
                         </div>
@@ -126,51 +205,7 @@
                         </div>
                     </div>
 
-                    <!-- Projet Nemeya -->
-                    <div class="project-card" data-category="flutter-laravel full-stack">
-                        <div class="project-image">
-                            <img src="assets/images/nemeya.png" alt="Nemeya App">
-                        </div>
-                        <div class="project-content">
-                            <h3>Nemeya App</h3>
-                            <p><strong>Défi :</strong> Concevoir une interface d'administration robuste pour piloter une plateforme mobile complète.</p>
-                            <p><strong>Solution :</strong> Dashboard d'administration Laravel avec gestion des utilisateurs, contenus et statistiques en temps réel.</p>
-                            <div class="project-tags">
-                                <span class="tag">#Laravel</span>
-                                <span class="tag">#Flutter</span>
-                                <span class="tag">#Admin</span>
-                                <span class="tag">#Full-Stack</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="project-btn view-site-btn" data-url="https://admin.nemeya.app">Voir le site</button>
-                                <button class="project-btn secondary view-code-btn" data-project="Nemeya App" disabled>Code (Privé)</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Projet trool -->
-                    <div class="project-card" data-category="flutter-laravel">
-                        <div class="project-image">
-                            <img src="assets/images/trool.png" alt="trool App">
-                        </div>
-                        <div class="project-content">
-                            <h3>Trool - Gestion de Communautés</h3>
-                            <p><strong>Défi :</strong> Créer une application mobile sociale permettant la création et la gestion de groupes et communautés.</p>
-                            <p><strong>Solution :</strong> Application Flutter cross-platform avec fonctionnalités sociales, messagerie et gestion de membres.</p>
-                            <div class="project-tags">
-                                <span class="tag">#Flutter</span>
-                                <span class="tag">#Mobile</span>
-                                <span class="tag">#Social</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="project-btn view-site-btn" data-url="https://trool.app">Voir le site</button>
-                                <button class="project-btn secondary view-code-btn" data-project="Trool" disabled>Code (Privé)</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Projet InformAfrik -->
-                    <div class="project-card" data-category="php">
+            <div class="project-card" data-category="php">
                         <div class="project-image">
                             <img src="assets/images/informafrik.jpg" alt="InformAfrik">
                         </div>
@@ -191,48 +226,6 @@
                         </div>
                     </div>
 
-                    <!-- Projet Dvelge Group -->
-                    <div class="project-card" data-category="php full-stack">
-                        <div class="project-image">
-                            <img src="assets/images/dvelgegroup.png" alt="Dvelge Group">
-                        </div>
-                        <div class="project-content">
-                            <h3>Dvelge Group - Site Corporate</h3>
-                            <p><strong>Défi :</strong> Donner une image professionnelle en ligne au groupe Dvelge et présenter ses différentes activités.</p>
-                            <p><strong>Solution :</strong> Site vitrine corporate moderne en PHP, design sobre et responsive, optimisé pour le référencement.</p>
-                            <div class="project-tags">
-                                <span class="tag">#PHP</span>
-                                <span class="tag">#Corporate</span>
-                                <span class="tag">#Business</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="project-btn view-site-btn" data-url="https://dvelgegroup.com">Voir le site</button>
-                                <button class="project-btn secondary view-code-btn" data-project="Dvelge Group" disabled>Code (Privé)</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Projet Dvelge Formation -->
-                    <div class="project-card" data-category="php full-stack">
-                        <div class="project-image">
-                            <img src="assets/images/dvelgegroup.png" alt="Dvelge Formation">
-                        </div>
-                        <div class="project-content">
-                            <h3>Dvelge Formation - E-learning</h3>
-                            <p><strong>Défi :</strong> Mettre en place une plateforme de gestion des formations et d'apprentissage en ligne pour le groupe Dvelge.</p>
-                            <p><strong>Solution :</strong> Plateforme LMS en PHP avec gestion des apprenants, des cours, des inscriptions et des certifications.</p>
-                            <div class="project-tags">
-                                <span class="tag">#PHP</span>
-                                <span class="tag">#Education</span>
-                                <span class="tag">#LMS</span>
-                            </div>
-                            <div class="project-actions">
-                                <button class="project-btn view-site-btn" data-url="https://formation.dvelgegroup.com">Voir le site</button>
-                                <button class="project-btn secondary view-code-btn" data-project="Dvelge Formation" disabled>Code (Privé)</button>
-                            </div>
-                        </div>
-                    </div>
-
                 </div>
             </section>
 
@@ -244,5 +237,6 @@
 
     <script src="script.js"></script>
     <script src="assets/js/projets.js"></script>
+    <script src="assets/js/hx-pages.js"></script>
 </body>
 </html>
